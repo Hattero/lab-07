@@ -28,7 +28,7 @@ public class MainActivityTest {
 
     @Rule
     public ActivityScenarioRule<MainActivity> scenario =
-            new ActivityScenarioRule<MainActivity>(MainActivity.class);
+            new ActivityScenarioRule<>(MainActivity.class);
 
     @Test
     public void testAddCity() {
